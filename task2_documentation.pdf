@@ -1,0 +1,13 @@
+Task 2: Data Cleaning & Preprocessing
+Objective:
+To clean and preprocess the Titanic dataset for machine learning.
+Steps Performed:
+1. Loaded dataset using Pandas.
+2. Handled missing values using median and mode.
+3. Removed Cabin column due to many missing values.
+4. Removed duplicate records.
+5. Converted categorical data into numerical format.
+6. Applied feature scaling using MinMaxScaler.
+7. Detected and removed outliers using IQR method.
+Final Outcome:
+The dataset is clean, consistent, and ready for machine learning.
